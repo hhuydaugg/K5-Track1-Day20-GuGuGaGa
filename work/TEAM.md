@@ -3,7 +3,7 @@
 | | Họ tên | GitHub |
 |---|---|---|
 | Người 1 | Nguyễn Hoàng Huy (2A202603410) | [hhuydaugg](https://github.com/hhuydaugg) |
-| Người 2 | | |
+| Người 2 | Phạm Quỳnh Anh (2A202603671) | |
 
 ## Ai làm phần nào
 
