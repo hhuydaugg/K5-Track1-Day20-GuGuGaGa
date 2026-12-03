@@ -10,7 +10,7 @@
 
 **Chạy bằng:** code gọi API, mỗi lô 30 tin, script [`scripts/c3_gan_nhan.py`](../scripts/c3_gan_nhan.py).
 
-**Ngữ cảnh mỗi tin:** trùng các cột người gắn tay được xem.
+**Ngữ cảnh mỗi tin:** trùng các cột người gắn tay được xem, thêm cột `dang_lam_bai` từ `05` vì luật 3 của bộ B dựa vào cột này để nhận `lam_bai_tap`.
 - `loi_ai_dang_duoc_tra_loi` lấy từ `05`.
 - "Tin trước" là tin liền trước của cùng người, cùng bài giảng, cách không quá 30 phút. Script tự kiểm: luật này dựng lại đúng cột tin trước của cả 30 dòng trên phiếu tay.
 
@@ -23,7 +23,11 @@
 
 Nguồn: [`prompt_v1.txt`](prompt_v1.txt).
 
-Chỗ `{{BO_NHAN_B}}` được script điền từ bảng trong [`codebook-B.md`](codebook-B.md), mỗi nhãn thành một dòng gồm tên, định nghĩa, hai ví dụ và trường hợp dễ nhầm. Mỗi mã tin ví dụ được kèm tối đa 20 chữ đầu của tin đó.
+Chỗ `{{BO_NHAN_B}}` được script điền từ [`codebook-B.md`](codebook-B.md):
+- bảng nhãn: mỗi nhãn thành một dòng gồm tên, định nghĩa, hai ví dụ và trường hợp dễ nhầm;
+- mục "Luật phân xử": chép nguyên 4 luật của bộ B.
+
+Mỗi mã tin nhắc tới trong hai phần này được kèm tối đa 20 chữ đầu của tin đó, để model thấy ví dụ thật.
 
 ```
 Bạn là người gắn nhãn log chat của Preclass, một app để người học xem video bài giảng trước buổi lớp. Trong app, người học nhắn cho các AI: Trợ giảng Snoop trả lời câu hỏi; Ducky Hay Hỏi và Naveen Thinking hay hỏi ngược người học; Cụt Tinh Nghịch chêm lời; Dino Thích Viết ghi chú.
@@ -36,6 +40,7 @@ Mỗi tin có các trường:
 - ma_tin: mã tin, giữ nguyên khi trả lời.
 - kieu: question (hỏi), reply (trả lời một lời AI), mention (gõ @tên gọi một bạn học AI).
 - agent_duoc_goi: AI mà người học nhắn tới.
+- dang_lam_bai: khi người học nhắn lúc đang làm một câu hỏi hay mini lab: chua_lam, da_lam, danh_sach, lab_chua_nop, lab_tong_quan (trống nếu không làm bài).
 - loi_ai_dang_duoc_tra_loi: với tin trả lời, nguyên văn lời AI mà người học đang trả lời.
 - tin_truoc_cua_nguoi_hoc_trong_hoi_thoai: tin ngay trước của cùng người học, cùng bài giảng, cách không quá 30 phút (trống nếu không có).
 - cau_hoc_vien_viet: nguyên văn tin cần gắn nhãn.

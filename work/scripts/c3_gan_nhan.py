@@ -25,7 +25,7 @@ SEED, N_MAU, LO = 20261203, 300, 30
 WIN_START, WIN_END = pd.Timestamp("2026-10-07"), pd.Timestamp("2026-12-01")
 GAP_PHUT = 30   # "tin trước": cùng người, cùng bài giảng, cách <= 30 phút; khớp cả 30 dòng của phiếu tay (tự kiểm)
 NHAN_A = ["coc_loc", "ngoai_bai", "bam_nut", "dap_ngan", "tu_hoi", "hoi_sau", "neu_y_rieng"]
-FIELDS = ["ma_tin", "kieu", "agent_duoc_goi", "loi_ai_dang_duoc_tra_loi",
+FIELDS = ["ma_tin", "kieu", "agent_duoc_goi", "dang_lam_bai", "loi_ai_dang_duoc_tra_loi",
           "tin_truoc_cua_nguoi_hoc_trong_hoi_thoai", "cau_hoc_vien_viet"]
 
 
@@ -67,8 +67,15 @@ def bo_nhan_b(c):
         t = " ".join(str(text.get(m.group(), "")).split()[:20])
         return f'{m.group()} "{t}"'
 
-    names, lines = [], []
-    for row in (LAB / "codebook-B.md").read_text(encoding="utf-8").splitlines():
+    md = (LAB / "codebook-B.md").read_text(encoding="utf-8").splitlines()
+    names, lines, luat, in_luat = [], [], [], False
+    for row in md:
+        if row.startswith("## "):
+            in_luat = row.startswith("## Luật phân xử")   # mục luật phân xử, tới tiêu đề ## kế tiếp
+            continue
+        if in_luat and row.strip():
+            luat.append(re.sub(r"T\d{5}", kem_chu, row.strip()))
+            continue
         cells = [x.strip() for x in row.strip().strip("|").split("|")]
         if not row.lstrip().startswith("|") or len(cells) < 5:
             continue
@@ -80,6 +87,8 @@ def bo_nhan_b(c):
                      f"{re.sub(r'T\d{5}', kem_chu, cells[3])}. Dễ nhầm: {cells[4]}")
     if not names:
         return [], "(Lần chạy này chưa có bộ nhãn B: bỏ qua nhãn B, chỉ gắn nhãn A.)"
+    if luat:
+        lines += ["", "Luật phân xử bộ B:"] + luat
     return names, "\n".join(lines)
 
 
@@ -115,7 +124,8 @@ def chay(prompt, tap, ra, n=None):
     system = Path(prompt).read_text(encoding="utf-8").replace("{{BO_NHAN_B}}", doan_b)
     assert "{{" not in system, "prompt còn chỗ chưa điền"
     if tap == "tay":
-        rows = phieu_tay()   # đúng các cột người gắn tay nhìn thấy
+        # các cột người gắn tay nhìn thấy, thêm dang_lam_bai từ 05 (luật 3 của bộ B cần cột này)
+        rows = phieu_tay().merge(c[["ma_tin", "dang_lam_bai"]], on="ma_tin", how="left", validate="1:1")
     else:
         ids = pd.read_csv(LAB / "mau_300.csv", encoding="utf-8").ma_tin
         rows = c.set_index("ma_tin").loc[ids].reset_index()
