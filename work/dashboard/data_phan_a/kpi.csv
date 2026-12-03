@@ -1,0 +1,7 @@
+the,so,dinh_nghia,so_voi,mau_so,loai
+North Star · người xem xong ≥1 video / tuần,57 người,"Số người có ≥1 video đạt N3 (đoạn đã phát, gộp trùng, ≥80% độ dài) trong tuần 23–29/11",Tuần 16–22/11: 95 người · đỉnh 122 người tuần 09–15/11,"588 người hoạt động; đếm người, không đếm lượt",Outcome
+Activation · xem xong video trong 7 ngày đầu,"31,7%","Trong 7 ngày kể từ hành động đầu tiên trong app, có ≥1 video đạt N3","Lớp Level 3-4: 35,8% (155/433) · các lớp khác: 14,0% (14/100)",533 người bắt đầu 07/10–23/11 (đủ 7 ngày để quan sát),Outcome
+Retention · quay lại học ở tuần +1,"30,0%","Có hành vi học (phát video, tin tự viết, viết hoặc ôn sổ) ở tuần ngay sau tuần bắt đầu","Tuần +2: 17,0% (86/506)",530 người bắt đầu từ 07/10 đến hết 22/11,Outcome
+Xem video · cặp người × video xem xong,"42,5%","Cặp người × video đạt N3, chia cho mọi cặp đã mở video","Lớp Level 3-4: 45,4% · các lớp khác: 8,3%",4.930 cặp người × video,Outcome (gần đúng)
+Trợ giảng AI · người tự viết câu hỏi,"29,8%",Có ≥1 tin tự gõ cho Snoop; bỏ tin app tự điền khi bấm nút,"07/10–16/11: 22,6% (116/514) · 17–30/11: 25,8% (81/314)",588 người hoạt động,Output
+Canh chừng · video phát khi tab ẩn,"21,9%",Lần ghi đoạn đã phát có ly_do_ghi = hidden hoặc có chuyển tab; thấp là tốt,"07/10–16/11: 20,3% · 17–30/11: 24,5%",12.129 lần ghi đoạn đã phát,Output (guardrail)

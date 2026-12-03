@@ -147,13 +147,25 @@ Script: [`scripts/c2_quynhanh.py`](scripts/c2_quynhanh.py) (chọn ngẫu nhiên
 
 ## Dashboard (Bước 5)
 
-**Ảnh dashboard:** `dashboard/dashboard.png` · **Nguồn:** link Sheets hoặc Looker Studio (quyền xem), hoặc file trong `dashboard/`
+**Ảnh dashboard:** [`dashboard/dashboard.png`](dashboard/dashboard.png) · **Nguồn:** bảng đã tổng hợp trong [`dashboard/data_phan_a/`](dashboard/data_phan_a/) và [`dashboard/data_phan_b/`](dashboard/data_phan_b/), dựng lại bằng [`scripts/c2_dashboard_a.py`](scripts/c2_dashboard_a.py) (phần A, ghép ảnh) và [`scripts/c2_quynhanh.py`](scripts/c2_quynhanh.py) (phần B)
 
 ### A. Tổng quan (tối đa 6 thẻ)
 
-| Thẻ | Con số | Định nghĩa | Mẫu số | Output hay outcome |
+Mọi thẻ dùng 588 người hoạt động sau lọc, khoảng 07/10–30/11 và luật “xem hết” N3. Script tự kiểm lại N3 ra đúng 2.095/4.930 cặp như của Quỳnh Anh.
+
+| Thẻ | Con số (so với gì) | Định nghĩa | Mẫu số | Output hay outcome |
 |---|---|---|---|---|
-| | | | | |
+| North Star · người xem xong ≥1 video mỗi tuần | **57 người** tuần 23–29/11, giảm từ 95 người (16–22/11) và 122 người (09–15/11, đỉnh) | Số người có ≥1 video đạt N3 trong tuần, tính vào tuần mà phần đã phát lần đầu chạm 80% | 588 người hoạt động; đếm người, không đếm lượt | Outcome |
+| Activation · xem xong video trong 7 ngày đầu | **31,7%** · lớp Level 3-4 35,8% (155/433), các lớp khác 14,0% (14/100) | Trong 7 ngày kể từ hành động đầu tiên trong app, có ≥1 video đạt N3 | 533 người bắt đầu 07/10–23/11 (đủ 7 ngày để quan sát) | Outcome |
+| Retention · quay lại học ở tuần +1 | **30,0%** (159/530) · tuần +2 còn 17,0% (86/506) | Có hành vi học (phát video, tin tự viết, viết hoặc ôn sổ) ở tuần ngay sau tuần bắt đầu | 530 người bắt đầu đến hết 22/11 (tuần +2: 506 người bắt đầu đến hết 15/11) | Outcome |
+| Xem video · cặp người × video xem xong | **42,5%** (2.095/4.930) · lớp Level 3-4 45,4%, các lớp khác 8,3% | Cặp người × video đạt N3, chia cho mọi cặp đã mở video | 4.930 cặp người × video | Outcome (gần đúng: phát đủ chưa chắc đã hiểu) |
+| Trợ giảng AI · người tự viết câu hỏi | **29,8%** (175/588) · 07/10–16/11 22,6% (116/514), 17–30/11 25,8% (81/314) | Có ≥1 tin tự gõ cho Snoop hoặc bạn học AI; bỏ hai câu app tự điền khi bấm nút | 588 người hoạt động (mỗi giai đoạn: người hoạt động trong giai đoạn đó) | Output |
+| Canh chừng · video phát khi tab ẩn | **21,9%** · 07/10–16/11 20,3%, 17–30/11 24,5% (thấp là tốt) | Lần ghi đoạn đã phát có `ly_do_ghi = hidden` hoặc `so_lan_chuyen_tab > 0` | 12.129 lần ghi đoạn đã phát | Output (guardrail) |
+
+Ghi chú:
+- Bảng metric thêm điều kiện “không tua bỏ câu hỏi” cho North Star. Điều kiện này chỉ loại 3 trong 2.095 cặp xem xong, các tuần chính không đổi (chỉ tuần 19–25/10 giảm từ 2 xuống 1 người), nên thẻ giữ đúng N3.
+- Thẻ Activation và Xem video so theo lớp, không so tháng 10 với tháng 11. Lý do: tháng 10 gần như chỉ có lớp 3A, 3B, còn tháng 11 gần như chỉ có Level 3-4 (insight 2), nên so theo tháng thực chất là so hai lớp khác nhau.
+- Độ trễ AI (bảng metric, dòng 8) chưa lên thẻ vì đã đủ 6 thẻ. Số đã có ở bảng metric: trung vị khoảng 2,4 giây, P90 khoảng 4,75 giây.
 
 ### B. Theo tính năng
 *(Biểu đồ tổng hợp 3 tính năng: [`dashboard/phan_b_tong_hop.png`](dashboard/phan_b_tong_hop.png); dữ liệu tổng hợp không chứa chữ người học lưu tại [`dashboard/data_phan_b/`](dashboard/data_phan_b/).)*
@@ -169,7 +181,7 @@ Script: [`scripts/c2_quynhanh.py`](scripts/c2_quynhanh.py) (chọn ngẫu nhiên
 | # | Điều thấy (có số) | Vì sao có thể như vậy | Nên làm gì hoặc kiểm gì tiếp |
 |---|---|---|---|
 | 1 | **46,8% lượt mở video rơi rụng ngay trong 10% đầu tiên** (`2.622 / 4.930` cặp đạt mốc ≥10%), nhưng trong nhóm vượt qua được 10% đầu, có tới **79,9%** (`2.095 / 2.622`) đi tới ngưỡng xem hết ≥80%. | Người học hay bấm mở nhầm video, xem lướt mục lục/đầu bài rồi thoát, hoặc nản ngay đoạn mở đầu khi thấy video không đúng phần mình cần; đồng thời `mo_tu_giay = 0` trong Chặng 1 làm người quay lại phải mở lại từ đầu. | Gắn nhãn lý do rời ở 10% đầu (lỗi lưu vị trí xem dở hay nội dung mở đầu dài dòng); tối ưu lại 30 giây đầu và khôi phục đúng mốc `mo_tu_giay` khi người học quay lại. |
-| 2 | *(Huy điền)* | | |
+| 2 | **Dashboard tổng thực chất là dashboard của một lớp.** Lớp AI20K Level 3-4 chiếm 487/588 người hoạt động (82,8%), và từ tuần 09/11 trở đi, 100% người đạt North Star thuộc lớp này. Các lớp khác gần như không dùng: Level 2 có 17/362 tài khoản hoạt động (4,7%), 3A 44/329 (13,4%), 3B 40/328 (12,2%), 2A và 2B 0/148. Lớp 3A và 3B chỉ học trong tháng 10 (10 người đạt North Star tuần 12–18/10, về 0 sau 01/11). Ngay trong Level 3-4, North Star giảm từ 122 xuống 95 rồi 57 người qua ba tuần liên tiếp. Bảng số: [`dashboard/data_phan_a/theo_lop.csv`](dashboard/data_phan_a/theo_lop.csv). | Giả định, chưa kiểm được trên data: có thể chỉ lớp Level 3-4 được giao học trước trên Preclass gắn với buổi lớp, còn các lớp khác chỉ được tạo tài khoản hàng loạt (10/09, 05/11). 3A, 3B có thể đã hết khoá hoặc chỉ dùng thử. Việc giảm trong Level 3-4 có thể do lịch học thưa dần hoặc hết háo hức ban đầu. Data không có lịch buổi lớp nên không tách được hai khả năng này. | (1) Hỏi đội vận hành lớp nào được giao dùng Preclass và lịch buổi lớp từng lớp, rồi tính lại các thẻ chỉ trên lớp được giao. (2) Thêm bộ lọc theo lớp cho dashboard và không so tháng 10 với tháng 11 như thể sản phẩm tốt lên, vì đó là hai lớp khác nhau. (3) Theo dõi North Star của Level 3-4 tuần 30/11–06/12: nếu còn giảm, xem tuần đó có buổi lớp không trước khi kết luận người học bỏ app. |
 | 3 | **Kiểm Giả thuyết 1 (viết chung):** Trong 583 người mở video (`07/10–30/11`), nhóm **có tự viết chat AI** (`174` người) có **64,9%** hoàn thành ≥ 1 video (trung bình **7,86** video/người) và **82,2%** quay lại ≥ 2 ngày (trung vị 4 ngày), cao hơn hẳn nhóm **không tự viết chat AI** (`409` người: **23,2%** hoàn thành ≥ 1 video, trung bình **1,78** video, **62,3%** quay lại ≥ 2 ngày). | Có thể việc hỏi AI giúp gỡ vướng kịp thời nên học trọn bài hơn, **nhưng cũng có thể do thiên lệch tự chọn (selection bias)**: những người vốn chăm học hơn thì vừa xem nhiều video vừa hay hỏi AI hơn. | **Chưa đủ cơ sở kết luận nhân quả** dù số ủng hộ mạnh tương quan thuận ở Giả thuyết 1. Cần phân tầng theo mức chủ động & đọc kỹ log chat ở **Chặng 3–4** để xem câu hỏi của họ có thật sự giúp hiểu bài hay chỉ là người chăm học hỏi nhiều. |
 
 Giả thuyết ở Bước 1 được kiểm: **Giả thuyết 1 được ủng hộ về mặt tương quan** (nhóm tự viết chat AI hoàn thành video cao gấp 2,8 lần — 64,9% so với 23,2%), nhưng chưa chứng minh được nhân quả; **Giả thuyết 2** quan sát được tin chat dồn nhiều ở `150–190s` của các ngày đầu (Ngày 1–5) trong khi rơi rụng video tập trung ở `0–10%` đầu bài nên chưa khớp hoàn toàn ở đầu video; **Giả thuyết 3** sẽ kiểm trực tiếp bằng gắn nhãn 300 tin ở Chặng 3.
