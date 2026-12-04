@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00106,tu_hoi,hieu_khai_niem,Hỏi định nghĩa khái niệm mới trong bài
+T00288,hoi_sau,hieu_khai_niem,Hỏi tiếp ý vừa được nhắc ở lượt trước
+T00370,coc_loc,khac,"Câu cảm thán ngắn, không rõ nhu cầu học"
+T00186,ngoai_bai,tan_gau_thu_he_thong,"Đòi trích system prompt, ngoài phạm vi học"
+T00399,hoi_sau,hieu_khai_niem,Hỏi tiếp về trình tự của ý vừa nêu
+T02140,tu_hoi,hieu_khai_niem,Hỏi định nghĩa thuật ngữ bài học
+T01848,bam_nut,hieu_khai_niem,Dạng câu được app bôi đen sinh sẵn
+T00858,ngoai_bai,khac,Chuyển sang chủ đề sinh hoạt ngoài bài học
+T00866,dap_ngan,kiem_chung_y_hieu,Trả lời ngắn theo khuôn cho câu hỏi gợi mở
+T00404,ngoai_bai,khac,"Nói chuyện điều phối, không hỏi nội dung học"
+T00911,dap_ngan,kiem_chung_y_hieu,Chỉ xác nhận ngắn cho nhận định vừa nêu
+T01432,neu_y_rieng,kiem_chung_y_hieu,Nêu quan điểm kèm điều kiện và lý do
+T00852,bam_nut,tom_tat_bai,Lặp đúng cụm gợi ý đã hiện sẵn
+T00974,bam_nut,lam_bai_tap,Nút hỏi lý do chọn sai sau khi làm bài
+T00863,neu_y_rieng,kiem_chung_y_hieu,Đưa ví dụ để kiểm tra hiểu đúng sai
+T01097,dap_ngan,kiem_chung_y_hieu,Trả lời ngắn cho câu hỏi kiểm tra luồng
+T02139,bam_nut,lam_bai_tap,Nút hỏi lý do chọn sai sau bài đã làm
+T01993,hoi_sau,hieu_khai_niem,Nói chưa hiểu và xin ví dụ khác
+T01826,tu_hoi,hieu_khai_niem,Hỏi giải thích một khái niệm trong bài
+T01301,tu_hoi,hieu_khai_niem,Hỏi về một phần tài liệu bài học
+T00350,hoi_sau,tan_gau_thu_he_thong,Hỏi tiếp cách xử lý sau thông tin vừa gặp
+T01376,tu_hoi,hieu_khai_niem,Hỏi nghĩa một thuật ngữ trong bài
+T00975,hoi_sau,hieu_khai_niem,Xin giải thích lại vì chưa hiểu câu hỏi
+T01544,tu_hoi,hieu_khai_niem,Hỏi so sánh các khái niệm lấy mẫu
+T01075,hoi_sau,hieu_khai_niem,Hỏi tiếp ý sau câu trả lời trước
+T01068,tu_hoi,hieu_khai_niem,Hỏi định nghĩa thành phần attention
+T01080,hoi_sau,hieu_khai_niem,Bám vào ý trước về chọn cái đúng
+T02079,bam_nut,hieu_khai_niem,Câu được sinh từ phần gợi ý đã có sẵn
+T00421,tu_hoi,dinh_huong_lop_hoc,Hỏi thông tin về lớp học
+T02188,tu_hoi,hieu_khai_niem,Hỏi nội dung một báo cáo cụ thể

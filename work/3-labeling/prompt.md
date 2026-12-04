@@ -83,9 +83,32 @@ Tin nhắn người dùng gửi kèm mỗi lô: `Gắn nhãn cho từng tin tron
 
 ## Phiên bản 2 (sau khi sửa)
 
-*(Điền sau khi chấm prompt v1 trên 15 tin đầu của phiếu tay: xem lỗi ở 15 tin đầu, sửa prompt một vòng, rồi đo lại trên 15 tin sau.)*
+Nguồn: [`prompt_v2.txt`](prompt_v2.txt). Chỉ sửa luật 3 và luật 10 của bộ A, phần còn lại giữ nguyên v1.
 
-Đã sửa gì, vì sao:
+Đã sửa gì, vì sao (chỉ dựa trên lỗi ở stt 1–15):
+- **Luật 3, `hoi_sau`.** #2 (`T00288`) hỏi lại gần y tin trước, chỉ thêm "thế" ở đầu. #5 (`T00399`) có "thế" nhưng tin trước hỏi ý khác. v1 thấy từ nối nên gắn cả hai là `hoi_sau`, trong khi luật 3 của đề xếp hai trường hợp này vào `tu_hoi`. v2 nói rõ: có từ nối chưa đủ.
+- **Luật 10, `bam_nut`.** #13 (`T00852`) là người học gõ lại y tin trước của mình. v1 đoán đó là "cụm gợi ý hiện sẵn" và gắn `bam_nut`, dù model không thấy slide. v2 chỉ cho gắn `bam_nut` khi câu khớp hai khuôn nút, hoặc chép nguyên lời AI có trong dữ liệu.
+- **Không sửa** các tin mà nhãn chốt khác luật của bộ A. Ví dụ #6 (`T02140`) chốt `coc_loc`, nhưng luật 5 lấy đúng câu này làm ví dụ `tu_hoi`. #14 (`T00974`) chốt `coc_loc`, nhưng luật 1 nói câu do nút sinh ra luôn là `bam_nut`. Muốn model khớp những tin này thì phải viết ngược bộ nhãn A của đề.
+
+Hai luật sau khi sửa:
 ```
-(dán prompt)
+3. hoi_sau phải nối với lượt trước (có từ nối như "vậy", "thế", "còn", "tức là", hoặc nhắc lại ý của câu trả lời ngay trước), và hỏi tiếp về cùng ý vừa được trả lời: vì sao, ví dụ khác, "nếu… thì sao", "vẫn chưa hiểu". Đọc tin trước của cùng người trong cùng hội thoại. Có từ nối mà chưa đủ: nếu tin trước hỏi một ý khác thì tin này vẫn là tu_hoi. Sang ý khác, dù cùng video, là tu_hoi. Hỏi lại gần y câu cũ, kể cả khi thêm "thế" hay "vậy" ở đầu, cũng là tu_hoi.
+10. Câu chép nguyên câu gợi ý trên slide, hoặc chép lời của bạn học AI, mà không thêm gì, thì coi như bam_nut. Bạn không thấy slide, nên chỉ gắn bam_nut khi câu khớp một trong hai khuôn nút ở bảng trên, hoặc chép nguyên một đoạn có trong loi_ai_dang_duoc_tra_loi. Đừng đoán một câu ngắn là gợi ý có sẵn. Người học gõ lại y tin trước của chính mình không phải bam_nut.
 ```
+
+## Prompt dùng cho mẫu 300: v1
+
+- Trên 15 tin sau (stt 16–30), v2 khớp nhãn chốt 2/15, v1 khớp 1/15. Chênh một tin trên 15 tin là quá nhỏ để nói v2 tốt hơn.
+- v2 làm hỏng luật 1. Phiếu tay có 5 tin khớp khuôn nút: v1 gắn `bam_nut` 4 tin, v2 chỉ 2 tin. Hai tin bôi đen slide #7 (`T01848`) và #28 (`T02079`) bị v2 chuyển thành `tu_hoi`.
+- Mẫu 300 có 96 tin khớp khuôn nút. Nếu v2 gắn những tin này thành `tu_hoi`, tỷ lệ "chủ động" trên dashboard sẽ bị thổi lên.
+- Vì vậy [`labels.csv`](labels.csv) được chạy bằng v1. Số khớp và lỗi chi tiết ở [`agreement.md`](agreement.md).
+
+**Ép luật 1 bằng code sau khi model gắn.**
+- Trên mẫu 300, chính v1 cũng chỉ gắn `bam_nut` cho 47 trong 96 tin khớp khuôn nút.
+  - Tin bôi đen slide: 35 trên 80.
+  - "Vì sao mình chọn sai câu này?": 12 trên 16.
+- Phiếu tay chỉ có 5 tin loại này nên không thấy được lỗi đó.
+- Luật 1 là khớp chuỗi, không cần model phán đoán. Lệnh `ep_nut` trong script đổi 49 tin này về `bam_nut`: 24 tin từ `tu_hoi`, 22 tin từ `hoi_sau`, 3 tin từ `dap_ngan`. Cột `ly_do_ngan` của các tin này ghi rõ là ép theo luật 1.
+- Nhãn B giữ nguyên vì model vẫn đọc được nhu cầu của tin.
+- Chỉ ép trên `labels.csv`. File chấm phiếu tay (`model_tay_v1.csv`, `model_tay_v2.csv`) giữ nguyên nhãn model, để số khớp đo đúng prompt.
+- Vì sao không dùng v2 rồi ép luật 1: v2 chỉ hơn 1 tin trên 15 tin sau, và lần sửa luật 10 đã làm model đọc sai một khuôn câu của app. Chưa đo được lần sửa đó còn đổi nhãn nào khác, nên giữ v1, bản đã đo mà không có tác dụng phụ này.

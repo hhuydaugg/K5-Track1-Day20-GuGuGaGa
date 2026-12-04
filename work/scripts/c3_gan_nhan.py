@@ -4,7 +4,10 @@ Chạy từ thư mục gốc repo:
   python -X utf8 work/scripts/c3_gan_nhan.py mau
   python -X utf8 work/scripts/c3_gan_nhan.py chay --prompt work/3-labeling/prompt_v1.txt --tap tay --ra work/3-labeling/model_tay_v1.csv
   python -X utf8 work/scripts/c3_gan_nhan.py cham --model work/3-labeling/model_tay_v1.csv
-  python -X utf8 work/scripts/c3_gan_nhan.py chay --prompt work/3-labeling/prompt_v2.txt --tap mau --ra work/3-labeling/labels.csv
+  (v2: như hai dòng trên với prompt_v2.txt và model_tay_v2.csv)
+  python -X utf8 work/scripts/c3_gan_nhan.py chay --prompt work/3-labeling/prompt_v1.txt --tap mau --ra work/3-labeling/labels.csv
+  python -X utf8 work/scripts/c3_gan_nhan.py ep_nut --file work/3-labeling/labels.csv
+  (mẫu 300 chạy bằng v1, rồi ép luật 1 cho tin bấm nút; lý do ở work/3-labeling/prompt.md)
 
 Key: biến môi trường OPENAI_API_KEY, hoặc file .env ở thư mục cha của repo. Dữ liệu gửi qua API OpenAI
 không được dùng để huấn luyện (mặc định của API). File ghi ra chỉ có mã tin và nhãn, không chép chữ người học.
@@ -113,7 +116,7 @@ def goi_model(client, system, items, names_b):
     raise RuntimeError("model không trả đủ mã tin sau 3 lần")
 
 
-def chay(prompt, tap, ra, n=None):
+def chay(prompt, tap, ra, n=None, ds=None):
     from openai import OpenAI
     key = os.environ.get("OPENAI_API_KEY")
     if not key:
@@ -127,7 +130,7 @@ def chay(prompt, tap, ra, n=None):
         # các cột người gắn tay nhìn thấy, thêm dang_lam_bai từ 05 (luật 3 của bộ B cần cột này)
         rows = phieu_tay().merge(c[["ma_tin", "dang_lam_bai"]], on="ma_tin", how="left", validate="1:1")
     else:
-        ids = pd.read_csv(LAB / "mau_300.csv", encoding="utf-8").ma_tin
+        ids = pd.read_csv(ds or LAB / "mau_300.csv", encoding="utf-8").ma_tin
         rows = c.set_index("ma_tin").loc[ids].reset_index()
     items = [{k: ("" if pd.isna(v) else str(v)) for k, v in r.items()} for r in rows[FIELDS].head(n).to_dict("records")]
     client, out = OpenAI(api_key=key), []
@@ -166,6 +169,25 @@ def cham(model_file):
     print(sai[["stt", "nhan_chot", "model", "ly_do"]].to_string())
 
 
+def la_cau_nut(text):
+    """Tin khớp đúng hai khuôn câu app tự điền: bôi đen slide, và nút sau câu trả lời sai."""
+    t = text.astype(str).str.strip()
+    return (t.str.lower().str.startswith("giải thích giúp mình đoạn này trong bài giảng")
+            | (t == "Vì sao mình chọn sai câu này?")).values
+
+
+def ep_nut(file):
+    """Luật 1 bộ A: câu app tự điền khi bấm nút luôn là bam_nut. Model bỏ sót nhiều tin loại này nên ép bằng khớp chuỗi.
+    Chỉ dùng cho labels.csv; file chấm phiếu tay giữ nguyên nhãn model để đo đúng prompt."""
+    lab = pd.read_csv(file, encoding="utf-8")
+    nut = la_cau_nut(chat().set_index("ma_tin").loc[lab.ma_tin, "cau_hoc_vien_viet"])
+    doi = nut & (lab.nhan_A != "bam_nut").values
+    print(f"{nut.sum()} tin khớp khuôn nút, model đã gắn bam_nut {nut.sum() - doi.sum()}, đổi {doi.sum()} tin từ:")
+    print(lab[doi].nhan_A.value_counts().to_string())
+    lab.loc[doi, ["nhan_A", "ly_do_ngan"]] = ["bam_nut", "Khớp khuôn nút của app, ép theo luật 1"]
+    lab.to_csv(file, index=False, encoding="utf-8")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="lenh", required=True)
@@ -175,12 +197,16 @@ if __name__ == "__main__":
     p.add_argument("--tap", choices=["tay", "mau"], required=True)
     p.add_argument("--ra", required=True)
     p.add_argument("--n", type=int, help="chỉ chạy n tin đầu (để thử)")
+    p.add_argument("--ds", help="với --tap mau: file CSV có cột ma_tin thay cho mau_300.csv (Chặng 4: tin của 4 pro user)")
     q = sub.add_parser("cham")
     q.add_argument("--model", required=True)
+    sub.add_parser("ep_nut").add_argument("--file", required=True)
     a = ap.parse_args()
     if a.lenh == "mau":
         mau()
     elif a.lenh == "chay":
-        chay(a.prompt, a.tap, a.ra, a.n)
+        chay(a.prompt, a.tap, a.ra, a.n, a.ds)
+    elif a.lenh == "ep_nut":
+        ep_nut(a.file)
     else:
         cham(a.model)

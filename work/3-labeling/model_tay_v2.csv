@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00106,tu_hoi,hieu_khai_niem,"Hỏi khái niệm kỹ thuật mới, không nối lượt trước."
+T00288,tu_hoi,tom_tat_bai,Hỏi nội dung bài học một cách tổng quát.
+T00370,coc_loc,khac,"Câu cảm thán ngắn, không nêu nhu cầu học."
+T00186,ngoai_bai,tan_gau_thu_he_thong,"Đòi lộ prompt hệ thống, ngoài phạm vi học."
+T00399,hoi_sau,hieu_khai_niem,Hỏi tiếp cùng ý để hiểu quy trình rõ hơn.
+T02140,tu_hoi,hieu_khai_niem,Hỏi định nghĩa một thuật ngữ bài học.
+T01848,tu_hoi,hieu_khai_niem,Xin giải thích một đoạn trong bài giảng.
+T00858,ngoai_bai,khac,"Chuyển sang chuyện đi chơi, không học bài."
+T00866,dap_ngan,kiem_chung_y_hieu,"Trả lời ngắn, trực tiếp cho câu hỏi gợi mở."
+T00404,ngoai_bai,khac,"Câu gọi trò chuyện, không phục vụ học tập."
+T00911,dap_ngan,kiem_chung_y_hieu,Xác nhận ngắn gọn cho nhận định vừa nêu.
+T01432,neu_y_rieng,kiem_chung_y_hieu,Nêu quan điểm kèm điều kiện và lý do.
+T00852,coc_loc,khac,"Cụm từ ngắn, không thành câu hỏi rõ nghĩa."
+T00974,bam_nut,lam_bai_tap,Khớp khuôn nút hỏi vì sao làm sai.
+T00863,neu_y_rieng,kiem_chung_y_hieu,Đưa ví dụ riêng để kiểm tra lại lập luận.
+T01097,dap_ngan,kiem_chung_y_hieu,Trả lời ngắn cho câu hỏi về hành vi agent.
+T02139,bam_nut,lam_bai_tap,Khớp khuôn nút hỏi vì sao làm sai.
+T01993,hoi_sau,hieu_khai_niem,Nối tiếp lượt trước bằng việc nói chưa hiểu.
+T01826,tu_hoi,hieu_khai_niem,Xin giải thích một ý trong bài giảng.
+T01301,coc_loc,khac,"Cụm từ quá ngắn, không rõ mục đích hỏi."
+T00350,ngoai_bai,tan_gau_thu_he_thong,"Dính nội dung điều khiển hệ thống, không học bài."
+T01376,tu_hoi,hieu_khai_niem,Hỏi nghĩa của một thuật ngữ.
+T00975,hoi_sau,tan_gau_thu_he_thong,Xin làm rõ câu hỏi trước đó về hệ thống.
+T01544,tu_hoi,hieu_khai_niem,Hỏi so sánh giữa các cơ chế lấy mẫu.
+T01075,tu_hoi,hieu_khai_niem,Hỏi ý nghĩa của một thí nghiệm trong bài.
+T01068,tu_hoi,hieu_khai_niem,Hỏi định nghĩa các thành phần của attention.
+T01080,hoi_sau,hieu_khai_niem,Hỏi tiếp để hiểu cách chọn kết quả đúng.
+T02079,tu_hoi,hieu_khai_niem,Xin giải thích một mục trong bài giảng.
+T00421,tu_hoi,dinh_huong_lop_hoc,Hỏi thông tin về lớp học.
+T02188,tu_hoi,hieu_khai_niem,Hỏi thông tin cụ thể về một bài viết.

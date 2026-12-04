@@ -1,4 +1,4 @@
-"""Chặng 2 (phần Huy): 6 thẻ KPI phần A và ảnh dashboard/dashboard.png (phần A + phần B; phần C thêm ở Chặng 4).
+"""Chặng 2 (phần Huy): 6 thẻ KPI phần A và ảnh dashboard/dashboard.png (phần A + phần B + B4 của Chặng 3 + phần C của Chặng 4).
 
 Chạy từ thư mục gốc repo:  python -X utf8 work/scripts/c2_dashboard_a.py
 Dùng chung tập người work/clean/hoc_vien.csv (588 người hoạt động, 07/10–30/11) và luật "xem hết" N3 của
@@ -181,13 +181,19 @@ for r in rows:
     print(f"- {r[0]}: {r[1]} | so với: {r[3]} | mẫu số: {r[4]}")
 print("North Star theo tuần:", ", ".join(f"{t} {v}" for t, v in ns_df.values))
 
-# ---------- Ảnh: A (6 thẻ + North Star theo tuần), B (ảnh tổng hợp của Quỳnh Anh), C (Chặng 4) ----------
+# ---------- Ảnh: A (6 thẻ + North Star theo tuần), B (ảnh tổng hợp của Quỳnh Anh + B4 của Chặng 3), C (Chặng 4) ----------
 INK, MUTED, ACCENT, DIM, LINE = "#191919", "#5C6270", "#257de0", "#B8CBE6", "#DCE1EE"
 img = plt.imread(DASH / "phan_b_tong_hop.png")
+img4 = plt.imread(DASH / "phan_b_4_ai_muc_chu_dong.png")   # vẽ bằng c3_doc_ket_qua.py
+img_c = plt.imread(DASH / "phan_c_nhom.png")               # vẽ bằng c4_phan_nhom.py
 W_IN = 26.85
 B_IN = img.shape[0] / img.shape[1] * W_IN    # chiều cao ảnh phần B khi trải hết bề ngang
 B_TOP = 9.65                                  # mọi vị trí dưới đây tính bằng inch từ mép trên
-H_IN = B_TOP + B_IN + 1.5
+B4_TOP = B_TOP + B_IN + 0.3
+B4_IN = img4.shape[0] / img4.shape[1] * W_IN
+C_TOP = B4_TOP + B4_IN + 0.85
+C_IN = img_c.shape[0] / img_c.shape[1] * W_IN
+H_IN = C_TOP + C_IN + 0.3
 fig = plt.figure(figsize=(W_IN, H_IN), dpi=100, facecolor="white")
 
 
@@ -250,7 +256,10 @@ axn.spines["bottom"].set_color(LINE)
 ftext(0.4, B_TOP - 0.55, "B · Theo tính năng", fontsize=19, weight="bold", color=ACCENT)
 axb = axes_in(0, B_TOP, W_IN, B_IN)
 axb.imshow(img); axb.axis("off")
-ftext(0.4, B_TOP + B_IN + 0.25, "C · Phân nhóm người dùng", fontsize=19, weight="bold", color=ACCENT)
-ftext(0.4, B_TOP + B_IN + 0.8, "Điền ở Chặng 4.", fontsize=13, color=MUTED)
+axb4 = axes_in(0, B4_TOP, W_IN, B4_IN)
+axb4.imshow(img4); axb4.axis("off")
+ftext(0.4, B4_TOP + B4_IN + 0.25, "C · Phân nhóm người dùng", fontsize=19, weight="bold", color=ACCENT)
+axc = axes_in(0, C_TOP, W_IN, C_IN)
+axc.imshow(img_c); axc.axis("off")
 fig.savefig(DASH / "dashboard.png", facecolor="white")
 print("Đã ghi work/dashboard/dashboard.png và work/dashboard/data_phan_a/")

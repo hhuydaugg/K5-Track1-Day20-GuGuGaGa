@@ -1,31 +1,31 @@
 stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu
-1,T00106,coc_loc,,,
-2,T00288,coc_loc,,,
-3,T00370,coc_loc,,,
-4,T00186,coc_loc,,,
-5,T00399,coc_loc,,,
-6,T02140,coc_loc,,,
-7,T01848,coc_loc,,,
-8,T00858,ngoai_bai,,,
-9,T00866,hoi_sau,,,
-10,T00404,coc_loc,,,
-11,T00911,tu_hoi,,,
-12,T01432,tu_hoi,,,
-13,T00852,coc_loc,,,
-14,T00974,coc_loc,,,
-15,T00863,hoi_sau,,,
-16,T01097,tu_hoi,,,
-17,T02139,coc_loc,,,
-18,T01993,coc_loc,,,
-19,T01826,coc_loc,,,
-20,T01301,coc_loc,,,
-21,T00350,coc_loc,,,
-22,T01376,coc_loc,,,
-23,T00975,hoi_sau,,,
-24,T01544,coc_loc,,,
-25,T01075,coc_loc,,,
-26,T01068,coc_loc,,,
-27,T01080,coc_loc,,,
-28,T02079,coc_loc,,,
-29,T00421,coc_loc,,,
-30,T02188,coc_loc,,,
+1,T00106,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+2,T00288,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+3,T00370,coc_loc,coc_loc,coc_loc,
+4,T00186,coc_loc,neu_y_rieng,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+5,T00399,coc_loc,hoi_sau,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+6,T02140,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+7,T01848,coc_loc,hoi_sau,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+8,T00858,ngoai_bai,ngoai_bai,ngoai_bai,
+9,T00866,hoi_sau,dap_ngan,hoi_sau,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+10,T00404,coc_loc,ngoai_bai,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+11,T00911,tu_hoi,ngoai_bai,tu_hoi,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+12,T01432,tu_hoi,neu_y_rieng,tu_hoi,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+13,T00852,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+14,T00974,coc_loc,bam_nut,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+15,T00863,hoi_sau,neu_y_rieng,hoi_sau,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+16,T01097,tu_hoi,ngoai_bai,tu_hoi,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+17,T02139,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+18,T01993,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+19,T01826,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+20,T01301,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+21,T00350,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+22,T01376,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+23,T00975,hoi_sau,hoi_sau,hoi_sau,
+24,T01544,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+25,T01075,coc_loc,hoi_sau,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+26,T01068,coc_loc,dap_ngan,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+27,T01080,coc_loc,neu_y_rieng,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+28,T02079,coc_loc,hoi_sau,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+29,T00421,coc_loc,ngoai_bai,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)
+30,T02188,coc_loc,ngoai_bai,coc_loc,Hai người lệch; cặp thống nhất chốt theo nhãn người 1 (Huy)

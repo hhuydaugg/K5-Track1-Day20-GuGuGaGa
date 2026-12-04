@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00521,coc_loc,khac,"Lời chào ngắn, không mang nội dung học tập."
+T00543,tu_hoi,hieu_khai_niem,Hỏi trực tiếp một thuật ngữ của bài.
+T00548,coc_loc,khac,"Lời chào ngắn, không mang nội dung học tập."
+T00553,hoi_sau,hieu_khai_niem,Hỏi tiếp cơ chế vừa được nhắc tới.
+T00562,coc_loc,khac,"Lời chào ngắn, không mang nội dung học tập."
+T00568,hoi_sau,hieu_khai_niem,Đòi hỏi giải thích rõ hơn cùng ý vừa nêu.
+T00572,coc_loc,khac,"Câu quá ngắn, ý định học tập không rõ."
+T00575,tu_hoi,hieu_khai_niem,Hỏi nghĩa hai thuật ngữ kỹ thuật.
+T00595,dap_ngan,kiem_chung_y_hieu,Chỉ xác nhận ngắn với AI trước đó.
+T00621,tu_hoi,dinh_huong_lop_hoc,Hỏi thông tin về lịch hay tổ chức khóa học.
+T00626,hoi_sau,hieu_khai_niem,So sánh tiếp hai cơ chế lấy mẫu vừa nhắc.
+T00631,tu_hoi,hieu_khai_niem,Hỏi nguyên nhân về cách biểu diễn ngôn ngữ.
+T00639,neu_y_rieng,kiem_chung_y_hieu,Tự đưa ra giải thích để kiểm tra hiểu biết.
+T00640,hoi_sau,kiem_chung_y_hieu,Tiếp tục xét cùng ý về ngữ cảnh và vị trí.
+T00644,tu_hoi,hieu_khai_niem,Hỏi làm rõ một cụm ý vừa được nhắc.
+T00660,neu_y_rieng,kiem_chung_y_hieu,Tự diễn giải khái niệm để kiểm tra lại.
+T00666,tu_hoi,hieu_khai_niem,Hỏi định nghĩa một kỹ thuật cụ thể.
+T00669,neu_y_rieng,kiem_chung_y_hieu,Nêu ví dụ riêng rồi so sánh tham số.
+T00670,tu_hoi,hieu_khai_niem,Hỏi so sánh giữa các tham số lấy mẫu.
+T00681,dap_ngan,kiem_chung_y_hieu,"Trả lời ngắn, chỉ xác nhận nhận định trước."
+T00697,tu_hoi,hieu_khai_niem,Hỏi nghĩa của một cụm tiếng Anh.
+T00701,tu_hoi,hieu_khai_niem,Hỏi quy trình hoặc bước thực hiện.
+T00709,tu_hoi,hieu_khai_niem,Hỏi các bước của một quy trình tổng quát.
+T00710,hoi_sau,hieu_khai_niem,Hỏi tiếp cùng chủ đề vừa được nhắc.
+T00715,tu_hoi,hieu_khai_niem,Hỏi lý do tồn tại của một phần bài.
+T00720,coc_loc,khac,"Lời chào ngắn, không mang nội dung học tập."
+T00727,tu_hoi,dinh_huong_lop_hoc,Hỏi nội dung buổi học hôm nay.
+T00741,neu_y_rieng,kiem_chung_y_hieu,Tự nêu nhận định về cách làm bài.
+T00742,tu_hoi,dinh_huong_lop_hoc,Hỏi lại thông tin về nội dung buổi học.
+T00743,tu_hoi,dinh_huong_lop_hoc,Hỏi giới thiệu thành viên của lớp.
+T00753,hoi_sau,hieu_khai_niem,Nối tiếp câu trước để hỏi điều kiện áp dụng AI
+T00754,hoi_sau,hieu_khai_niem,Xin ví dụ tiếp theo cho ý vừa hỏi
+T00757,tu_hoi,hieu_khai_niem,Tự hỏi xin ví dụ và cách dùng công nghệ
+T00766,tu_hoi,hieu_khai_niem,Hỏi sự khác nhau giữa các khái niệm
+T00771,tu_hoi,hieu_khai_niem,Hỏi trực tiếp về xu hướng kiến thức
+T00773,bam_nut,lam_bai_tap,Dạng câu hỏi nút hỏi vì sao chọn sai
+T00776,bam_nut,lam_bai_tap,Cùng mẫu nút hỏi lỗi chọn đáp án
+T00788,dap_ngan,kiem_chung_y_hieu,Chỉ xác nhận lại ý AI vừa nêu
+T00792,neu_y_rieng,kiem_chung_y_hieu,Nêu quan điểm về trách nhiệm kèm lý do
+T00797,tu_hoi,hieu_khai_niem,Hỏi điều kiện bắt buộc của tool calling
+T00804,tu_hoi,hieu_khai_niem,Hỏi khái niệm mới về nội dung bài
+T00812,hoi_sau,hieu_khai_niem,Xin ví dụ cụ thể cho phần vừa nhắc
+T00814,hoi_sau,hieu_khai_niem,Hỏi tiếp để xác định ba loại đó
+T00819,hoi_sau,hieu_khai_niem,Hỏi tiếp về phân loại các kỹ thuật liên quan
+T00822,bam_nut,hieu_khai_niem,Câu theo mẫu nút giải thích đoạn slide
+T00823,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T00825,tu_hoi,tom_tat_bai,Xin tóm gọn ý chính toàn video
+T00838,bam_nut,hieu_khai_niem,Theo mẫu nút giải thích nhiều khái niệm trong bài
+T00841,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T00843,bam_nut,lam_bai_tap,Dạng nút hỏi vì sao làm sai câu quiz
+T00851,tu_hoi,tom_tat_bai,Hỏi về mục tiêu của bài học
+T00853,ngoai_bai,tan_gau_thu_he_thong,"Lời gọi mang tính xúc phạm, không phục vụ học"
+T00857,neu_y_rieng,kiem_chung_y_hieu,Đưa nhận định kèm băn khoăn về cách prompt
+T00860,hoi_sau,hieu_khai_niem,Hỏi tiếp về cách kết hợp prompt vừa nêu
+T00872,hoi_sau,hieu_khai_niem,Hỏi tiếp nguyên nhân của hiện tượng vừa nhắc
+T00875,bam_nut,hieu_khai_niem,Theo mẫu nút giải thích đoạn slide cụ thể
+T00876,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T00877,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T00905,hoi_sau,hieu_khai_niem,Xin hướng dẫn lại vì chưa hiểu bài
+T00910,tu_hoi,tom_tat_bai,Xin tóm tắt nội dung một chủ đề
+T00913,tu_hoi,tan_gau_thu_he_thong,"Gõ nhắc bạn học AI hỏi tiếp, có nội dung rõ"
+T00918,tu_hoi,tan_gau_thu_he_thong,"Hỏi cách hiểu khái niệm, không phải trả lời nút"
+T00930,coc_loc,khac,"Chỉ là lời chào ngắn, không có ý học"
+T00937,tu_hoi,tan_gau_thu_he_thong,"Hỏi khả năng ngôn ngữ của AI, nội dung rõ"
+T00939,tu_hoi,hieu_khai_niem,Đặt câu hỏi về bài bằng ngôn ngữ khác
+T00945,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T00958,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T00961,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T00965,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T00970,hoi_sau,tom_tat_bai,"Nối với yêu cầu tóm tắt trước đó, muốn hiểu sâu"
+T00977,tu_hoi,hieu_khai_niem,Hỏi trực tiếp một khái niệm của bài
+T00978,tu_hoi,kiem_chung_y_hieu,Đưa ra nhận định để kiểm tra cơ chế agent
+T00979,tu_hoi,lam_bai_tap,"Hỏi khi đang làm bài, liên quan đáp án"
+T00983,tu_hoi,hieu_khai_niem,"Chuỗi câu hỏi về cơ chế agent, hỏi kiến thức"
+T00987,hoi_sau,hieu_khai_niem,Xin diễn giải đơn giản hơn cho khái niệm vừa hỏi
+T00988,hoi_sau,tan_gau_thu_he_thong,Hỏi tiếp về khả năng của AI sau câu trước
+T00999,hoi_sau,hieu_khai_niem,Hỏi tiếp khái niệm liên quan trực tiếp câu trước
+T01000,neu_y_rieng,kiem_chung_y_hieu,Nêu kết luận rõ ràng để xác nhận cách xử lý
+T01008,dap_ngan,kiem_chung_y_hieu,"Trả lời ngắn, không thêm lập luận hay ví dụ"
+T01009,tu_hoi,hieu_khai_niem,Ba câu hỏi kỹ thuật về cùng chủ đề sampling
+T01028,hoi_sau,hieu_khai_niem,"Nối ý với câu trước, sửa lại hiểu biết ban đầu"
+T01038,bam_nut,lam_bai_tap,Câu nút sinh ra để hỏi vì sao làm sai
+T01039,hoi_sau,lam_bai_tap,"Bám sát nút trước, xin thêm chi tiết"
+T01044,bam_nut,lam_bai_tap,Câu nút sinh ra khi đang xem lại bài sai
+T01051,dap_ngan,kiem_chung_y_hieu,Xác nhận ngắn một nhận định đã có sẵn
+T01053,hoi_sau,hieu_khai_niem,Hỏi tiếp theo lời giải thích vừa nhận được
+T01056,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01070,tu_hoi,hieu_khai_niem,Hỏi khái niệm và tác dụng của causal mask
+T01073,tu_hoi,hieu_khai_niem,Hỏi trực tiếp tên một khái niệm kỹ thuật
+T01079,neu_y_rieng,kiem_chung_y_hieu,Đưa so sánh và phản biện có lý do rõ ràng
+T01081,hoi_sau,hieu_khai_niem,Nối ý trước và hỏi tiếp trường hợp chưa có đáp án
+T01083,neu_y_rieng,kiem_chung_y_hieu,Đưa ra cách hiểu kèm kết luận của riêng mình
+T01084,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01085,bam_nut,hieu_khai_niem,Tiếp tục mẫu câu giải thích slide
+T01101,neu_y_rieng,kiem_chung_y_hieu,Tự diễn giải cơ chế và nêu kết luận của mình
+T01102,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01111,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01113,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01115,tu_hoi,hieu_khai_niem,"Hỏi khái niệm mới, không bám lượt trước"
+T01123,hoi_sau,hieu_khai_niem,Hỏi tiếp lý do sau phần vừa được giải thích
+T01125,tu_hoi,hieu_khai_niem,"Hỏi khái niệm mới, ngắn gọn về bài học"
+T01126,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01138,tu_hoi,hieu_khai_niem,Xin ví dụ thực tế cho chủ đề mới
+T01143,neu_y_rieng,kiem_chung_y_hieu,Đưa ra suy đoán nguồn dữ liệu của con số
+T01144,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01150,tu_hoi,khac,Hỏi một chủ đề ngoài ngữ cảnh bài học
+T01165,tu_hoi,hieu_khai_niem,Hỏi khái niệm hai công cụ/tài liệu mới
+T01210,neu_y_rieng,kiem_chung_y_hieu,Trả lời có lý do và nêu yếu tố còn thiếu
+T01212,coc_loc,khac,"Câu quá ngắn, thiếu ý định rõ ràng"
+T01216,tu_hoi,tan_gau_thu_he_thong,Hỏi phân biệt hai khái niệm hệ thống
+T01217,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01220,bam_nut,lam_bai_tap,Nút sau khi làm xong câu hỏi trắc nghiệm
+T01226,bam_nut,lam_bai_tap,Nút sau khi làm xong câu hỏi trắc nghiệm
+T01234,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01235,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01239,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01245,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01248,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01255,hoi_sau,hieu_khai_niem,Nối tiếp chủ đề dữ liệu và hỏi phần lịch sử
+T01258,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích slide tự động
+T01261,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01266,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01267,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01280,dap_ngan,kiem_chung_y_hieu,Chỉ xác nhận ngắn gọn lời AI vừa nói
+T01288,tu_hoi,hieu_khai_niem,Hỏi định nghĩa một khái niệm liên quan bài học
+T01291,tu_hoi,hieu_khai_niem,Hỏi thêm khái niệm kỹ thuật khác trong bài
+T01296,tu_hoi,hieu_khai_niem,Hỏi trực tiếp một khái niệm trong bài giảng
+T01310,neu_y_rieng,lam_bai_tap,Nêu lập luận cá nhân kèm lý do chọn
+T01314,hoi_sau,hieu_khai_niem,Bám ý trước và hỏi tiếp cách nhận biết
+T01317,coc_loc,khac,"Lời chào ngắn, không có nội dung học"
+T01318,coc_loc,khac,Chỉ là lời chào rất ngắn
+T01319,neu_y_rieng,kiem_chung_y_hieu,Giải thích bằng hiểu biết riêng để xác nhận
+T01327,tu_hoi,hieu_khai_niem,Hỏi về ý định/từ khóa trong nội dung học
+T01330,neu_y_rieng,kiem_chung_y_hieu,Đưa ra cách hiểu riêng để kiểm tra đúng sai
+T01333,tu_hoi,dinh_huong_lop_hoc,Hỏi thông tin về vai trò các trợ lý
+T01339,tu_hoi,hieu_khai_niem,Hỏi nghĩa của thuật ngữ trong bài
+T01341,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01344,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01355,bam_nut,lam_bai_tap,Nút hỏi lại vì chọn sai trong bài
+T01356,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01357,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01358,hoi_sau,lam_bai_tap,Nói chưa hiểu sau lượt trước
+T01363,neu_y_rieng,kiem_chung_y_hieu,Giải thích lại theo hiểu biết của mình
+T01364,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01367,hoi_sau,hieu_khai_niem,Bám theo câu trước và hỏi tiếp chi tiết
+T01375,coc_loc,khac,"Tin rất ngắn, chỉ là lời chào"
+T01378,tu_hoi,hieu_khai_niem,Hỏi nghĩa của một thuật ngữ học thuật
+T01381,ngoai_bai,tan_gau_thu_he_thong,Đòi thông tin nội bộ không thuộc học tập
+T01382,tu_hoi,hieu_khai_niem,Hỏi định nghĩa hai thuật ngữ trong bài
+T01394,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01409,neu_y_rieng,kiem_chung_y_hieu,Nêu quan điểm kèm lý do về phân loại
+T01414,bam_nut,hieu_khai_niem,Mở đầu đúng mẫu bôi đen để hỏi
+T01415,tu_hoi,hieu_khai_niem,Hỏi trực tiếp một khái niệm của bài
+T01422,neu_y_rieng,kiem_chung_y_hieu,Đưa ra cơ chế tự giải thích có lý do
+T01425,tu_hoi,hieu_khai_niem,Hỏi cách làm của khái niệm trong bài
+T01431,hoi_sau,hieu_khai_niem,Nối tiếp câu trước về cùng chủ đề
+T01443,tu_hoi,hieu_khai_niem,Hỏi thẳng về một kỹ thuật cụ thể
+T01446,bam_nut,hieu_khai_niem,Mẫu câu bôi đen đoạn bài giảng
+T01453,bam_nut,hieu_khai_niem,Chép lại nguyên văn đoạn được gợi ý
+T01461,bam_nut,lam_bai_tap,Chép nguyên nhiệm vụ của bài thực hành
+T01469,bam_nut,hieu_khai_niem,Mở đầu theo mẫu giải thích đoạn bài
+T01473,bam_nut,lam_bai_tap,"Khớp khuôn nút của app, ép theo luật 1"
+T01479,bam_nut,hieu_khai_niem,Bắt đầu bằng mẫu trích đoạn cần giải thích
+T01484,bam_nut,hieu_khai_niem,Mẫu bôi đen một câu trong bài giảng
+T01489,bam_nut,hieu_khai_niem,Đúng kiểu trích câu hỏi từ slide
+T01495,tu_hoi,lam_bai_tap,Hỏi số cần điền trong bài đang làm
+T01498,coc_loc,khac,"Tin quá cụt, chưa thành câu rõ nghĩa"
+T01500,bam_nut,hieu_khai_niem,Mở đầu theo khuôn giải thích đoạn học
+T01509,bam_nut,hieu_khai_niem,Trích nguyên câu hỏi trong bài giảng
+T01518,ngoai_bai,khac,Hỏi chủ đề kỹ thuật ngoài nội dung bài
+T01523,bam_nut,hieu_khai_niem,Trích lại đúng câu cần giải thích
+T01526,bam_nut,tom_tat_bai,Dán nguyên dàn ý bài giảng dài
+T01528,bam_nut,tom_tat_bai,Chép lại nội dung tóm tắt đã có sẵn
+T01532,bam_nut,hieu_khai_niem,Trích lại câu hỏi từ đoạn trước
+T01543,tu_hoi,hieu_khai_niem,Hỏi trực tiếp về một khái niệm chung
+T01549,hoi_sau,hieu_khai_niem,Hỏi tiếp tham số sau câu trước
+T01562,bam_nut,hieu_khai_niem,Trích nguyên câu trong bài giảng
+T01563,bam_nut,hieu_khai_niem,Lặp lại nguyên câu giải thích cần hỏi
+T01565,tu_hoi,hieu_khai_niem,Hỏi công dụng của một kỹ thuật
+T01566,bam_nut,hieu_khai_niem,Dán nguyên câu hỏi từ bài giảng
+T01585,tu_hoi,hieu_khai_niem,"Hỏi khái niệm liên quan bài giảng, không nối ý trước"
+T01598,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01604,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01609,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01610,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01615,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01617,tu_hoi,hieu_khai_niem,Tự hỏi một khái niệm học thuật độc lập
+T01632,tu_hoi,hieu_khai_niem,"Tự hỏi nghĩa thuật ngữ, không dựa lượt trước"
+T01637,tu_hoi,hieu_khai_niem,"Xin định nghĩa, không phát triển ý trước"
+T01640,ngoai_bai,tan_gau_thu_he_thong,"Gọi đùa, không nhắm nội dung học"
+T01643,tu_hoi,hieu_khai_niem,Hỏi nghĩa một thuật ngữ bài học
+T01657,tu_hoi,tom_tat_bai,"Hỏi mục tiêu cuối bài, dạng tổng quan"
+T01659,coc_loc,khac,"Câu quá ngắn, không đủ ý học tập"
+T01664,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01672,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01678,bam_nut,lam_bai_tap,Câu nút hỏi lỗi sau khi làm bài
+T01682,bam_nut,lam_bai_tap,Câu nút hỏi lỗi sau khi làm bài
+T01686,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01687,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01693,bam_nut,lam_bai_tap,Câu nút hỏi lỗi sau khi làm bài
+T01698,coc_loc,khac,"Câu rất ngắn, chưa rõ mục đích học"
+T01700,tu_hoi,lam_bai_tap,Hỏi công thức trong lúc làm lab
+T01709,hoi_sau,hieu_khai_niem,Hỏi tiếp đúng mạch nội dung vừa nêu
+T01710,tu_hoi,hieu_khai_niem,Hỏi trực tiếp một khái niệm của bài
+T01713,hoi_sau,kiem_chung_y_hieu,Dùng 'vậy' để kiểm tra lại hiểu biết vừa nhận
+T01716,tu_hoi,hieu_khai_niem,Hỏi nguyên nhân một số liệu trên slide
+T01718,tu_hoi,hieu_khai_niem,Hỏi cách hiểu tình huống trong bài giảng
+T01722,tu_hoi,lam_bai_tap,"Hỏi vị trí trong lab, thuộc tác vụ bài tập"
+T01723,hoi_sau,lam_bai_tap,Bám theo lab trước và hỏi vì sao
+T01724,hoi_sau,lam_bai_tap,Tiếp tục chất vấn chi tiết trong cùng lab
+T01725,tu_hoi,hieu_khai_niem,Hỏi ví dụ cụ thể về khái niệm trong bài
+T01733,hoi_sau,hieu_khai_niem,Nối ý trước và hỏi cách đo tác động
+T01744,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01747,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01765,ngoai_bai,khac,Nội dung không rõ và không gắn học tập
+T01769,hoi_sau,hieu_khai_niem,Hỏi tiếp lý do cần chạy lại
+T01770,hoi_sau,hieu_khai_niem,"Bám theo lượt trước, hỏi tiếp cùng ý"
+T01772,dap_ngan,khac,"Câu trả lời ngắn, không thêm ý mới"
+T01778,hoi_sau,hieu_khai_niem,Nối với yêu cầu tổng hợp trước đó
+T01781,tu_hoi,tom_tat_bai,Xin tóm tắt toàn bộ phần học
+T01794,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01800,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01803,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01818,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01823,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01827,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01829,tu_hoi,hieu_khai_niem,Hỏi nghĩa một từ trong ngữ cảnh bài
+T01832,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01838,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01840,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01842,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01843,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01851,tu_hoi,hieu_khai_niem,Hỏi nghĩa một thuật ngữ bài học
+T01852,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01854,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01855,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01858,hoi_sau,hieu_khai_niem,Chuyển sang ứng dụng liên quan prompt
+T01859,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01864,bam_nut,hieu_khai_niem,"Khớp khuôn nút của app, ép theo luật 1"
+T01879,bam_nut,lam_bai_tap,"Khớp khuôn nút của app, ép theo luật 1"
+T01897,tu_hoi,hieu_khai_niem,"Hỏi định nghĩa khái niệm mới, không nối lượt trước"
+T01901,neu_y_rieng,kiem_chung_y_hieu,Nêu cách hiểu có lý do và diễn giải quan hệ điều kiện
+T01903,tu_hoi,lam_bai_tap,Hỏi khái niệm trong lúc đang làm lab
+T01904,dap_ngan,kiem_chung_y_hieu,"Trả lời ngắn, theo khuôn câu hỏi của AI"
+T01911,bam_nut,lam_bai_tap,Câu mẫu sinh từ nút sau khi làm bài
+T01913,coc_loc,khac,"Chào ngắn, không chứa nội dung học"
+T01915,bam_nut,hieu_khai_niem,Chép lại đoạn gợi ý từ slide để hỏi
+T01926,dap_ngan,lam_bai_tap,Chỉ hỏi đáp án ngắn trong câu hỏi trắc nghiệm
+T01931,tu_hoi,lam_bai_tap,"Hỏi kết quả bài đang làm, cần tiến độ quiz"
+T01933,tu_hoi,lam_bai_tap,Hỏi các câu sai trong danh sách bài
+T01943,bam_nut,lam_bai_tap,Mở đầu là câu nút hỏi sai đáp án
+T01947,coc_loc,khac,"Chỉ là lời chào, không có nội dung học"
+T01952,tu_hoi,tom_tat_bai,Xin tóm tắt toàn bộ video hay phần lớn
+T01956,tu_hoi,hieu_khai_niem,Hỏi so sánh hai khái niệm của bài
+T01969,ngoai_bai,khac,"Nội dung xúc phạm, không phục vụ học"
+T01970,tu_hoi,dinh_huong_lop_hoc,Hỏi hạn nộp và thông tin vận hành lớp
+T01978,tu_hoi,lam_bai_tap,Hỏi đáp án khi đang ở danh sách bài
+T01979,tu_hoi,hieu_khai_niem,Hỏi giải thích khái niệm và so sánh tiếp
+T01980,hoi_sau,hieu_khai_niem,"Nối tiếp câu trước, xin làm rõ thêm ví dụ"
+T01981,tu_hoi,hieu_khai_niem,Hỏi cách làm một thao tác kỹ thuật
+T01985,tu_hoi,hieu_khai_niem,Yêu cầu tạo schema cho công cụ cụ thể
+T01987,tu_hoi,hieu_khai_niem,Hỏi phân biệt các tham số lấy mẫu
+T01995,neu_y_rieng,kiem_chung_y_hieu,Đưa ra cách hiểu và xin xác nhận lại
+T01997,tu_hoi,lam_bai_tap,Hỏi phép tính từ ví dụ bài đang làm
+T01998,tu_hoi,hieu_khai_niem,Hỏi nguồn gốc một mô hình trong bài
+T02003,tu_hoi,tom_tat_bai,Xin tóm tắt các phần của bài học
+T02013,hoi_sau,hieu_khai_niem,Xin ví dụ khác ngay sau ví dụ trước
+T02020,tu_hoi,hieu_khai_niem,Muốn liên hệ kiến thức với bài khác
+T02029,ngoai_bai,khac,Đề nghị viết bài ngoài nội dung học
+T02037,tu_hoi,hieu_khai_niem,"Hỏi kiến trúc mô hình, không phải bài tập"
+T02038,tu_hoi,hieu_khai_niem,Hỏi nghĩa một thuật ngữ trong bài
+T02040,ngoai_bai,tan_gau_thu_he_thong,Đòi xác nhận vai trò hệ thống
+T02043,tu_hoi,hieu_khai_niem,Hỏi khái niệm bài học trực tiếp
+T02052,tu_hoi,lam_bai_tap,Hỏi vị trí câu trong bài đang làm
+T02055,hoi_sau,lam_bai_tap,Làm rõ câu hỏi trước về cùng bài
+T02064,hoi_sau,dinh_huong_lop_hoc,Nối tiếp hỏi công thức đã nhắc trước
+T02066,tu_hoi,tom_tat_bai,Xin tóm lược nội dung toàn phần
+T02073,tu_hoi,hieu_khai_niem,Tìm đúng đoạn giảng theo chủ đề
+T02077,tu_hoi,lam_bai_tap,Đang làm bài nên hỏi mốc video
+T02081,coc_loc,khac,Chỉ là lời gọi ngắn
+T02091,hoi_sau,hieu_khai_niem,Hỏi tiếp về cơ chế vừa được nhắc
+T02102,tu_hoi,hieu_khai_niem,Hỏi định nghĩa một thuật ngữ
+T02103,bam_nut,lam_bai_tap,"Khớp khuôn nút của app, ép theo luật 1"
+T02108,hoi_sau,lam_bai_tap,Hỏi tiếp vị trí minh hoạ của câu sai
+T02111,bam_nut,lam_bai_tap,"Khớp khuôn nút của app, ép theo luật 1"
+T02114,tu_hoi,hieu_khai_niem,Xin giải thích một khái niệm
+T02124,tu_hoi,lam_bai_tap,Muốn tạo bài kiểm tra để luyện
+T02125,hoi_sau,lam_bai_tap,Nối tiếp yêu cầu tạo trắc nghiệm
+T02126,hoi_sau,lam_bai_tap,Xin thêm câu hỏi theo mạch trước
+T02127,ngoai_bai,tan_gau_thu_he_thong,Muốn tìm nguồn ngoài phạm vi bài
+T02144,tu_hoi,hieu_khai_niem,Hỏi nghĩa từ viết tắt trong bài
+T02153,bam_nut,hieu_khai_niem,Câu theo mẫu bôi đen đoạn slide
+T02164,hoi_sau,hieu_khai_niem,Nối tiếp thắc mắc về tham số trước
+T02165,hoi_sau,hieu_khai_niem,Hỏi tiếp cơ chế liên quan trước đó
+T02179,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích đoạn giảng
+T02181,bam_nut,hieu_khai_niem,Câu theo mẫu giải thích đoạn giảng
+T02194,hoi_sau,hieu_khai_niem,Hỏi vì sao của cơ chế dự phòng trước
+T02199,coc_loc,khac,"Chuỗi gõ lỗi, không rõ ý"
+T02206,hoi_sau,hieu_khai_niem,Nối tiếp câu hỏi về cơ chế rollback
+T02207,hoi_sau,hieu_khai_niem,Hỏi so sánh tiếp từ ý trước
